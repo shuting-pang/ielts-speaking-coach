@@ -1,0 +1,4 @@
+interface:
+  display_name: "雅思口语课堂教练"
+  short_description: "用中英双语追问拆解观点，补上生活细节和英文表达，再回到原题练一次"
+  default_prompt: "用 $ielts-speaking-coach 带我练一道雅思口语 Part 3 题，等我先答，再一步步帮我展开。"
